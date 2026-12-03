@@ -1,8 +1,8 @@
 {
   "swipl": {
-    "version": "10.1.21",
-    "commit": "a2e497d51320c8e474ccc8e314291fe5cff60dc7",
-    "name": "V10.1.21"
+    "version": "11.1.1",
+    "commit": "7ba51f513cfc4a583b7463b27bb84e6dc70e5b29",
+    "name": "V11.1.1"
   },
   "emsdk": {
     "version": "6.0.13",
