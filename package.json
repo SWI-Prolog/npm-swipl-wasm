@@ -28,7 +28,7 @@
     "@typescript-eslint/eslint-plugin": "^8.74.0",
     "@typescript-eslint/parser": "^8.32.1",
     "eslint": "^10.16.0",
-    "globals": "^17.14.0",
+    "globals": "^17.15.0",
     "http-server": "^14.1.1",
     "mocha": "^11.8.0",
     "node-static": "^0.7.11",
@@ -39,7 +39,7 @@
     "tsx": "^4.23.15",
     "typescript": "^5.9.3",
     "webpack": "^5.113.0",
-    "webpack-cli": "^7.3.1"
+    "webpack-cli": "^7.3.2"
   },
   "files": [
     "dist/**/*.js",
