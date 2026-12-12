@@ -5,9 +5,9 @@
     "name": "V10.1.21"
   },
   "emsdk": {
-    "version": "6.0.13",
-    "commit": "35659964bc2762fffec0d257997fb61475f765b7",
-    "name": "6.0.13"
+    "version": "7.0.5",
+    "commit": "5ae2b4675db7bf3f066f9b2c74f6e45837e2c0dd",
+    "name": "7.0.5"
   },
   "zlib": {
     "version": "1.4"
